@@ -1,0 +1,39 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10%;
+    background:linear-gradient(135deg,#a1c4fd, #c2e9fb)
+}
+
+button:hover{
+    background:#66a6ff;color:white; transform: scale(1.,1);
+    padding: 10px, 20px; font-size: 1.2em;
+    
+}
+#result{
+    font-size: 2em;
+    margin-top: 20px;
+    font-weight: bold;
+}
+#coin{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #888;
+    transition: transform 0.6s, box-shadow 0.6s;
+}
+#rpsGame{margin-top:10px;}
+.rps{
+  width:100px;height:100px;
+  margin:10px;cursor:pointer;
+  border-radius:15px;
+  transition:transform 0.2s, box-shadow 0.3s;
+}
+.rps:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 15px #66a6ff;
+}
+input,button{margin:5px;padding:5px;}
+#dice{transition:transform 0.5s;}
+#dice:hover{transform:rotate(20deg) scale(1.05);}
+#roll{padding:10px 20px;font-size:1.1em;margin-top:10px;}
